@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+results/
+data/clips/
+data/raw/
+data/manifest.csv
+*.wav
+*.flac
+*.pth
+*.pt
+figures/

@@ -1,0 +1,6 @@
+dataset,clip_id,source,group,sub,start_sec,orig_sr,dur,transcript
+librispeech,librispeech_000,260-123286-0,spk260,,,16000,4.0,EXAMPLE TRANSCRIPT
+vctk,vctk_000,p225_001,p225,,,48000,4.0,
+musdb18,musdb18_000,ANiceIdea,mixture,,12.0,44100,4.0,
+vocalset,vocalset_000,f1_arpeggios,f1,,3.0,44100,4.0,
+synthetic,synthetic_000,xtts_000,xtts,,,24000,4.0,EXAMPLE SYNTHETIC LINE
