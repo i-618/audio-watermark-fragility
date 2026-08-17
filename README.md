@@ -43,18 +43,18 @@ working.
 whether an adapter for it lives in `src/adapters/`; every scheme without one returns a
 placeholder telling you how to obtain it.
 
-| Scheme | Key | Embedding domain | Adapter | Repo | Licence |
-|---|---|---|---|---|---|
-| audiowmark | `audiowmark` | spectral magnitude (classical) | — |https://github.com/swesterfeld/audiowmark|GPL-3.0 license|
-| WavMark | `wavmark` | STFT magnitude | ✅ |https://github.com/wavmark/wavmark|MIT license|
-| AudioSeal | `audioseal` | narrowband carrier | ✅ |https://github.com/facebookresearch/audioseal|MIT license|
-| SilentCipher | `silentcipher` | RMS-scaled magnitude | ✅ |https://github.com/sony/silentcipher|MIT license|
-| DNN-AWM | `dnn_awm` | frequency-redundant magnitude | — |https://github.com/kosta-pmf/dnn-audio-watermarking|GPL-3.0 license|
-| Timbre | `timbre` | vocoder envelope | — |https://github.com/TimbreWatermarking/TimbreWatermarking|GPL-3.0 license|
-| WMCodec | `wmcodec` | codec latent | — |https://github.com/zjzser/WMCodec|No license|
-| VoiceMark | `voicemark` | speaker representation | — |https://huggingface.co/spaces/haiyunli/VoiceMark|No license|
-| AWARE | `aware` | learned latent | ✅ |https://github.com/deepmark/aware|MIT license|
-| AlignMark | `alignmark` | learned latent | — |https://huggingface.co/haiyunli/AlignMark|Apache License|
+| Scheme | Key | Adapter | Repo | Licence |
+|---|---|---|---|---|
+| audiowmark | `audiowmark` | — |https://github.com/swesterfeld/audiowmark|![GPL-3.0 license](https://img.shields.io/github/license/swesterfeld/audiowmark)|
+| WavMark | `wavmark` | ✅ |https://github.com/wavmark/wavmark|![MIT license](https://img.shields.io/github/license/wavmark/wavmark)|
+| AudioSeal | `audioseal` | ✅ |https://github.com/facebookresearch/audioseal|![MIT license](https://img.shields.io/github/license/facebookresearch/audioseal)|
+| SilentCipher | `silentcipher` | ✅ |https://github.com/sony/silentcipher|![MIT license](https://img.shields.io/github/license/sony/silentcipher)|
+| DNN-AWM | `dnn_awm` | — |https://github.com/kosta-pmf/dnn-audio-watermarking|![GPL-3.0 license](https://img.shields.io/github/license/kosta-pmf/dnn-audio-watermarking)|
+| Timbre | `timbre` | — |https://github.com/TimbreWatermarking/TimbreWatermarking|![GPL-3.0 license](https://img.shields.io/github/license/TimbreWatermarking/TimbreWatermarking)|
+| WMCodec | `wmcodec` | — |https://github.com/zjzser/WMCodec|![No license](https://img.shields.io/github/license/zjzser/WMCodec)|
+|VoiceMark | `voicemark` | — |https://huggingface.co/spaces/haiyunli/VoiceMark|![No license](https://img.shields.io/badge/license-not_specified-lightgrey)|
+| AWARE | `aware` | ✅ |https://github.com/deepmark/aware|![MIT license](https://img.shields.io/github/license/deepmark/aware)|
+| AlignMark | `alignmark` | — |https://huggingface.co/haiyunli/AlignMark|![Apache-2.0 License](https://img.shields.io/badge/license-Apache--2.0-green)|
 
 **WMCodec and VoiceMark state no licence.** That is all rights reserved, not permissive, so
 they are referenced and never vendored.
