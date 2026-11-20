@@ -179,3 +179,17 @@ that is a successful removal, not a partial one. `bit_acc` returns `0.0` only wh
 was detected at all, which is a different event and must not be averaged in as if it were
 a very good removal.
 
+## Citation
+
+If you use this work, please cite:
+
+```bibtex
+@INPROCEEDINGS{Kumara:FragileWatermarking,
+  AUTHOR="Likhith Kumara",
+  TITLE="How Fragile is Your Watermark? {Training-Free} Structural Removal of Neural
+  Audio Watermarks",
+  BOOKTITLE="2026 Asia Pacific Signal and Information Processing Association Annual
+  Summit and Conference (APSIPA ASC) (APSIPA ASC 2026)",
+  YEAR=2026
+}
+```
